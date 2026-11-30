@@ -1,0 +1,7 @@
+-std=c2x
+-D_DEFAULT_SOURCE
+-Iinclude
+-I/usr/local/include
+-Wall
+-Wextra
+-Wno-missing-braces
